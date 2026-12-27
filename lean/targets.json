@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "c8387c209a39002d1c5df553e7cc8ffb754994722fb37048911528d2d7095d10",
-      "source": {
-        "revision": "5d80916e75efb15630407f43218ffcada300c533",
-        "path": "README.md",
-        "sha256": "2ed4c638f7c84b6157a2b94e5d16ada330aeaa9f20fd2f2af077f961ced934d5",
-        "authors": [
-          "Sumit Rout",
-          "Some Sankar Bhattacharya",
-          "Paweł Horodecki"
-        ],
-        "locator": "Section IV.B, Table VII, PDF page 27",
-        "prior_credit": "The statement and source data are by Rout, Bhattacharya and Horodecki."
-      },
       "reading": {
         "en": {
           "statement": "The family in Table VII consists of the indicated five-by-five joint probability laws for all real state and measurement visibilities in the closed unit interval. At unit visibility in both parameters, each entry agrees with Equation 38. The reported hundred-point rational visibility grid lies in the positive part of that interval and every ordered pair on the grid gives a normalized nonnegative table. The first, twentieth and hundredth grid labels give one hundredth, one fifth and one, respectively.",
@@ -37,7 +23,45 @@
           "title": "对称三能级概率表的精确取值",
           "value": "验证非负性、归一化、无噪声特例和精确有限网格。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Each zero face is included for the probability claim. Full visibility is the Eq. 38 comparison. One hundredth and one are the grid endpoints.",
+        "correspondence": {
+          "conclusion": "Table entries are nonnegative and sum to one. Full visibility gives Equation 38. The rational grid lies in the positive interval and inherits the same probability validity.",
+          "correspondence": "The Table VII quantities are the accepted polynomial formulas. The Equation 38 entries are supplied independently and compared entry by entry.",
+          "definitions": "The target spells out the twenty-five table entries and defines the independently transcribed winning table of Equation 38.",
+          "hypotheses": "Each state and measurement visibility may be any real number in the closed unit interval. Grid indices range over all one hundred labels independently.",
+          "reviewer": "site-review-TaTfmhSWl-M7mtFwhyDLgROcJPZcnNu_0fjfWCyTRns",
+          "scope": "Probability-table values and their exact specializations in the source's symmetric task.",
+          "source_statement": "Table VII defines the two-visibility family of joint distributions in the symmetric qutrit task."
+        },
+        "dependencies": "Equation 38, Table VII, and the grid in Section IV.B.2. Positivity and normalization are verified directly without using any physical Born representation.",
+        "domains": "Two real visibility parameters and two finite observed indices with five labels each. The reporting grid has one hundred labels on either axis.",
+        "evidence": {
+          "audit_sha256": "e07b89faffacfa07bc3c83e702aac82c664738a6ea9d51fe765a56cf6274c6ff",
+          "owner_pull_request": 1,
+          "proposal_sha256": "07a17e28ba1244463e26b4c3d738d571a855d2dae688d76a41008cb31b55fb99"
+        },
+        "nonvacuity": "The grid contains both endpoints and the checked interior visibility one fifth, while the source's Table VII covers the whole square.",
+        "preparer": "site-publication-5d80916e75efb15630407f43218ffcada300c533",
+        "reviewer": "site-review-TaTfmhSWl-M7mtFwhyDLgROcJPZcnNu_0fjfWCyTRns",
+        "source_sha256": "2ed4c638f7c84b6157a2b94e5d16ada330aeaa9f20fd2f2af077f961ced934d5",
+        "target_digest": "c8387c209a39002d1c5df553e7cc8ffb754994722fb37048911528d2d7095d10"
+      },
+      "source": {
+        "authors": [
+          "Sumit Rout",
+          "Some Sankar Bhattacharya",
+          "Paweł Horodecki"
+        ],
+        "locator": "Section IV.B, Table VII, PDF page 27",
+        "path": "README.md",
+        "prior_credit": "The statement and source data are by Rout, Bhattacharya and Horodecki.",
+        "revision": "5d80916e75efb15630407f43218ffcada300c533",
+        "sha256": "2ed4c638f7c84b6157a2b94e5d16ada330aeaa9f20fd2f2af077f961ced934d5"
+      },
+      "state": "ready",
+      "target_digest": "c8387c209a39002d1c5df553e7cc8ffb754994722fb37048911528d2d7095d10"
     }
   }
 }
