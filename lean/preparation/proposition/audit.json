@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The two zero-visibility edges give the product distribution. Grid indices zero, nineteen and ninety-nine give respectively 1/100, 1/5 and 1.",
+      "clause": "table-vii",
+      "conclusion": "The restatement transcribes Equation 38 independently. Substituting both visibilities as one gives all twenty-five entries, and the symbolic sum of the general table is one.",
+      "definitions": "The numerator uses p times the measurement visibility for linear terms and p times its square for quadratic terms. I checked all five rows over denominator 144 against Table VII.",
+      "dependencies": "The polynomial entries and normalization can be checked by rational arithmetic. For example, the terms linear and quadratic in measurement visibility in the second row and fourth column together decrease its numerator by at most one. The other entries follow the same unit-square bounds.",
+      "hypotheses": "The restriction of the table theorem to the closed unit square and the separate positive rational grid match the domain specified by the table caption and numerical setup.",
+      "nonvacuity": "The closed square, the hundred grid points and each five-valued outcome coordinate are populated. The endpoint distribution has positive off-diagonal entries.",
+      "quantifiers": "The two real visibility variables range independently from zero through one for the probability law, and all twenty-five ordered outcome pairs are covered.",
+      "scope_and_credit": "Table VII and Equation 38 are on PDF page 27 of the assigned edition. The grid checks add value semantics and do not carry any no-solution assertion.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "07a17e28ba1244463e26b4c3d738d571a855d2dae688d76a41008cb31b55fb99",
+  "repository": "lean4human/L4H-20261227-141143-CAB3-SymmetricQutritTableProbabilityValues",
+  "reviewer_operation": "site-review-TaTfmhSWl-M7mtFwhyDLgROcJPZcnNu_0fjfWCyTRns",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The two real visibility variables range independently from zero through one for the probability law, and all twenty-five ordered outcome pairs are covered. The numerator uses p times the measurement visibility for linear terms and p times its square for quadratic terms. I checked all five rows over denominator 144 against Table VII. The restriction of the table theorem to the closed unit square and the separate positive rational grid match the domain specified by the table caption and numerical setup. The restatement transcribes Equation 38 independently. Substituting both visibilities as one gives all twenty-five entries, and the symbolic sum of the general table is one. The two zero-visibility edges give the product distribution. Grid indices zero, nineteen and ninety-nine give respectively 1/100, 1/5 and 1. The closed square, the hundred grid points and each five-valued outcome coordinate are populated. The endpoint distribution has positive off-diagonal entries. The polynomial entries and normalization can be checked by rational arithmetic. For example, the terms linear and quadratic in measurement visibility in the second row and fourth column together decrease its numerator by at most one. The other entries follow the same unit-square bounds. Table VII and Equation 38 are on PDF page 27 of the assigned edition. The grid checks add value semantics and do not carry any no-solution assertion.",
+  "source_digest": "2ed4c638f7c84b6157a2b94e5d16ada330aeaa9f20fd2f2af077f961ced934d5",
+  "target_id": "proposition"
+}
