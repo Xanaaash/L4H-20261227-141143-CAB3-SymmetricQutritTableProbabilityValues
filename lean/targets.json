@@ -9,5 +9,35 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-141143-CAB3-SymmetricQutritTableProbabilityValues",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "c8387c209a39002d1c5df553e7cc8ffb754994722fb37048911528d2d7095d10",
+      "source": {
+        "revision": "5d80916e75efb15630407f43218ffcada300c533",
+        "path": "README.md",
+        "sha256": "2ed4c638f7c84b6157a2b94e5d16ada330aeaa9f20fd2f2af077f961ced934d5",
+        "authors": [
+          "Sumit Rout",
+          "Some Sankar Bhattacharya",
+          "Paweł Horodecki"
+        ],
+        "locator": "Section IV.B, Table VII, PDF page 27",
+        "prior_credit": "The statement and source data are by Rout, Bhattacharya and Horodecki."
+      },
+      "reading": {
+        "en": {
+          "statement": "The family in Table VII consists of the indicated five-by-five joint probability laws for all real state and measurement visibilities in the closed unit interval. At unit visibility in both parameters, each entry agrees with Equation 38. The reported hundred-point rational visibility grid lies in the positive part of that interval and every ordered pair on the grid gives a normalized nonnegative table. The first, twentieth and hundredth grid labels give one hundredth, one fifth and one, respectively.",
+          "title": "Probability values of the symmetric qutrit table",
+          "value": "Check nonnegativity, normalization, the noiseless specialization and the exact finite grid."
+        },
+        "zh": {
+          "statement": "表 VII 给出五乘五联合概率分布族，态与测量的可见度均为闭单位区间中的实数。两参数均为一时，各条目与式（38）一致。文中所用的一百点有理数可见度网格位于该区间的正值部分，网格中的每个有序参数对均给出非负归一化的分布。 网格的第一个、第二十个与第一百个标号依次对应百分之一、五分之一与一。",
+          "title": "对称三能级概率表的精确取值",
+          "value": "验证非负性、归一化、无噪声特例和精确有限网格。"
+        }
+      }
+    }
+  }
 }
